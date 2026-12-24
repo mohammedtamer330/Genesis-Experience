@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "x-content-type-options", "value": "nosniff" },
+      { "key": "referrer-policy", "value": "same-origin" },
+      { "key": "x-frame-options", "value": "DENY" }
+    ] },
+    { "source": "/(assets|fonts)/(.*)", "headers": [ { "key": "cache-control", "value": "public, max-age=604800" } ] }
+  ]
+}

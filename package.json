@@ -1,0 +1,10 @@
+{
+  "name": "genesis27-experience",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "PGLITE=1 SETUP_CODE=local-setup-code node dev.mjs", "test": "node test/api.mjs" },
+  "dependencies": { "pg": "^8.13.1" },
+  "devDependencies": { "@electric-sql/pglite": "^0.2.17" },
+  "engines": { "node": "22.x" }
+}
